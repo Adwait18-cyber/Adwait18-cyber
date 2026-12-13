@@ -16,7 +16,7 @@ I am building my foundations in programming, mathematics, physics, and cybersecu
 | Project | What it demonstrates |
 |---|---|
 | [Student STEM Lab](https://github.com/Adwait18-cyber/adwaitmankeshwar48) | Python tools for quadratic equations, projectile motion, unit conversion, and automated tests |
-| [Cybersecurity Portfolio](https://github.com/Adwait18-cyber/cybersecurity-portfolio) | Defensive authentication-log analysis, synthetic data, tests, and cybersecurity study notes |
+| [Cybersecurity Portfolio](https://github.com/Adwait18-cyber/cybersecurity-portfolio) | Defensive authentication-log analysis, SHA-256 file-integrity monitoring, password safety checks, tests, and study notes. [Open the portfolio website source](https://github.com/Adwait18-cyber/cybersecurity-portfolio/tree/main/site). |
 | [TryHackMe Learning & Flask Authentication](https://github.com/Adwait18-cyber/tryhackme) | Introductory learning record and a local educational Flask authentication project |
 
 ## How I approach learning
